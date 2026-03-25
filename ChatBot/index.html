@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Helpdesk Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  <div class="container">
+    <h1>🎓 Campus Helpdesk</h1>
+    <div class="chatbox">
+      <div class="chat-header">Chat with CampusBot</div>
+      <div class="chat-messages" id="messages">
+        <div class="message bot">Hello! 👋 I'm your Campus Helpdesk Assistant. Ask me about timetables, fees, events, or facilities!</div>
+      </div>
+      <div class="quick-btns">
+        <button onclick="sendMessage('Library hours')">📚 Library</button>
+        <button onclick="sendMessage('Pay fees')">💳 Fees</button>
+        <button onclick="sendMessage('Timetable')">📅 Timetable</button>
+        <button onclick="sendMessage('Hostel')">🏠 Hostel</button>
+        <button onclick="sendMessage('WiFi')">📶 WiFi</button>
+        <button onclick="sendMessage('Medical center')">🏥 Medical</button>
+      </div>
+      <form class="chat-input" onsubmit="handleSubmit(event)">
+        <input type="text" id="userInput" placeholder="Type your question..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <div class="faq-section">
+      <h3>Frequently Asked Questions</h3>
+      <div class="faq-item" onclick="sendMessage('Library hours')">What are the library timings?</div>
+      <div class="faq-item" onclick="sendMessage('Pay fees')">How do I pay semester fees?</div>
+      <div class="faq-item" onclick="sendMessage('Timetable')">Where can I find my timetable?</div>
+      <div class="faq-item" onclick="sendMessage('Events')">What events are happening?</div>
+      <div class="faq-item" onclick="sendMessage('Cafeteria')">What are cafeteria timings?</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  </body>
+</html>
